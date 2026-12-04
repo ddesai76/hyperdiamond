@@ -1,6 +1,6 @@
 # hyperdiamond
 
-**4-D sensor data on the D4 lattice, in one C++23 header.**
+**4-D sensor data as a 24-cell**
 
 A 4-D radar measures distance, azimuth, elevation and Doppler. The usual way to hold that is a
 4-D array, a grid of tiny hypercubes. hyperdiamond holds it on the **D4 lattice** instead, where
