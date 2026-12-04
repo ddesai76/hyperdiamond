@@ -261,8 +261,6 @@ copying. The IPC itself (shared memory, a ring, signalling) is left to you.
 
 ## hypertrack
 
-![hypertrack's scene in hyperscope: three tracks, Doppler-colored lattice cells, time to collision](docs/scene.png)
-
 hypertrack is a complete example of a perception pipeline on the lattice. Three radars on a car
 (front, and front corners at ±50°) each produce a 48 × 24 × 8 × 32 tessar per frame. For each
 radar:
@@ -383,15 +381,6 @@ echo(regions(hypertrack.tracked!))
 echo(support(region(hypertrack.tracked!, "T2"), "distance"))
 ```
 
-Signet doesn't yet know the `lattice` marker, so hypertrack writes its Signet output without it.
-
-## References
-
-- J. H. Conway and N. J. A. Sloane, *Sphere Packings, Lattices and Groups*, 3rd ed., Springer,
-  1999. D4, its nearest-point algorithm (ch. 20), and second moments (ch. 2).
-- H. S. M. Coxeter, *Regular Polytopes*, 3rd ed., Dover, 1973. The 24-cell.
-- J. H. Conway and D. A. Smith, *On Quaternions and Octonions*, A K Peters, 2003. Hurwitz
-  quaternions and the binary tetrahedral group.
 
 ## License
 
