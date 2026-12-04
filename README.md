@@ -2,8 +2,6 @@
 
 **4-D sensor data on the D4 lattice, in one C++23 header.**
 
-![A diamond's Doppler slice: rhombic dodecahedra on staggered FCC sites, one tracked target](docs/diamond_slice.png)
-
 A 4-D radar measures distance, azimuth, elevation and Doppler. The usual way to hold that is a
 4-D array, a grid of tiny hypercubes. hyperdiamond holds it on the **D4 lattice** instead, where
 every cell is a **24-cell** (also called the *hyper-diamond* or *octaplex*), the one regular 4-D
